@@ -1,0 +1,12 @@
+#Alan Cordova 250199
+#programa que te dice el mayor de n nuermeros
+
+mayor = float('-inf')  # Inicializar el número mayor con un valor muy pequeño
+
+n = int(input("¿Cuántos números quieres ingresar? ")) 
+for i in range(n):  
+    num = float(input(f"Ingrese el número {i + 1}: "))
+    if num > mayor:  
+        mayor = num 
+        
+print(f"El número mayor es: {mayor}")
